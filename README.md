@@ -53,7 +53,7 @@ I'm a university student in Indonesia with a strong passion for blending **softw
 
 #
 ### 📫 Connect With Me!
-- **LinkedIn:** [linkedin.com/in/shofyanto](#) <!-- Masukkan link aslimu -->
+- **LinkedIn:** [linkedin.com/in/shofyanto-qodaery](https://www.linkedin.com/in/shofyanto-qodaery-236889423/) <!-- Masukkan link aslimu -->
 - **Instagram:** [@o.f.y__0](https://instagram.com/o.f.y__0) 
 - **Email:** [shoyantoqodar@gmail.com](mailto:emailmu@domain.com) <!-- Masukkan email aslimu -->
 
